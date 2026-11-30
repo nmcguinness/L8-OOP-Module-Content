@@ -7,7 +7,7 @@ stage: 2
 institution: DkIT
 author: OOP Teaching Team
 academic-year: 2026/27
-last-updated: 2026-11-26
+last-updated: 2026-11-30
 doc-type: assessment-guide
 related-brief: 2026-27-l8-s1-oop-ica2.md
 ---
@@ -241,7 +241,7 @@ A **tag** is a name that marks one commit, like a bookmark. We mark the commit t
 
 | Tag | Push it before |
 |:--|:--|
-| `st1` | Your show and tell 1 lab (Semester 3, Week 11) |
+| `st1` | Your show and tell 1 lab (Semester 3, Week 12, second lab) |
 | `st2` | Your show and tell 2 lab (Semester 4, Week 1) |
 | `final` | The hand-in deadline (Monday of Semester 4, Week 2, at 21:00) |
 
