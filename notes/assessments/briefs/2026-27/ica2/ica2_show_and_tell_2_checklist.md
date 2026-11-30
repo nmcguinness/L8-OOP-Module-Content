@@ -38,7 +38,7 @@ The task numbers, such as **Task 5**, are the numbered requirements in the brief
 
 | Item | Brief | Done |
 |:--|:--|:--:|
-| Tag `st2` pushed **before** your lab | Section 10 | [ ] |
+| Tag `st2` pushed **before** your lab, and checked on GitHub. The [setup guide, Part 7](ica2_github_setup.md#part-7---push-a-show-and-tell-tag) shows how. | Section 10 | [ ] |
 | At least 20 commits so far, made in at least 3 different weeks. You need 30 commits in 4 different weeks by the hand-in. | Section 10 | [ ] |
 | The project compiles, and `Demo` runs, from a fresh clone | Section 10 | [ ] |
 | Your show and tell 1 entry in `PROGRESS.md` has its **Feedback received** heading filled in | Section 7 | [ ] |

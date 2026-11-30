@@ -45,7 +45,7 @@ The task numbers, such as **Task 5**, are the numbered requirements in the brief
 | The three given interfaces are in the package `ica2.api`, with nothing changed or deleted | Section 3.2 | [ ] |
 | The project compiles from a fresh clone | Section 10 | [ ] |
 | At least 6 commits so far, each with a clear message that follows the commit message guidelines | Section 8 | [ ] |
-| Tag `st1` pushed **before** your lab | Section 10 | [ ] |
+| Tag `st1` pushed **before** your lab, and checked on GitHub. The [setup guide, Part 7](ica2_github_setup.md#part-7---push-a-show-and-tell-tag) shows how. | Section 10 | [ ] |
 
 ### A2. Enums and `Ticket`
 
