@@ -116,13 +116,33 @@ Only for students aiming above the Satisfactory (C) band. If you are aiming for 
 
 | Item | Brief | Done |
 |:--|:--|:--:|
+| `README.md` and `PROGRESS.md` are in the top folder, next to `pom.xml`, and the README shows on the front page of your repository on GitHub | Section 7.1 | [ ] |
+| The README has a heading for every section in the section 7 table, in the same order | Section 7.1 | [ ] |
+| Screenshots are in `docs/images/`, each shown with an HTML `<img>` tag that has alt text | Section 7.1 | [ ] |
 | Overview written | Section 7 | [ ] |
-| Class diagram updated to match your code, with `accTitle` and `accDescr` | Section 7 | [ ] |
-| Workflow diagram in `stateDiagram-v2`, matching your `canTransition` | Section 7 | [ ] |
 | Collection choice table complete for every Core job | Section 7 | [ ] |
 | Design decisions (a) to (f) drafted | Section 7 | [ ] |
 | At least one debugging log entry, with a screenshot | Section 7 | [ ] |
 | AI declaration included | Sections 7, 11 | [ ] |
+
+### A9. Diagrams
+
+Open your repository on GitHub to check these. A diagram that does not appear as a picture on GitHub does not count.
+
+| Item | Brief | Done |
+|:--|:--|:--:|
+| Both diagrams are written in Mermaid, inside your README, in a ` ```mermaid ` code block, not as picture files | Section 7.2 | [ ] |
+| GitHub draws both diagrams as pictures, with no error box | Section 7.1 | [ ] |
+| Each diagram has `accTitle` and `accDescr` on its first lines | Section 7.2 | [ ] |
+| Each diagram has a **Diagram description** paragraph under it, that describes the relationships, not the picture | Section 7.2 | [ ] |
+| **Class diagram:** it shows every class and interface in `ica2.model` and `ica2.api`, the enums, your help desk class and your command classes | Section 7 | [ ] |
+| **Class diagram:** it includes your own ticket type and the classes below it, three levels deep | Sections 4.4, 7 | [ ] |
+| **Class diagram:** each class is marked `<<sealed>>`, `<<non-sealed>>`, `<<final>>`, `<<abstract>>`, `<<interface>>` or `<<enumeration>>`, as it is in your code | Section 7.2 | [ ] |
+| **Class diagram:** "extends" and "implements" use the right arrows (solid and dashed lines) | Section 7.2 | [ ] |
+| **Class diagram:** each field that holds another object uses a diamond. You chose hollow or filled for each one, and can explain why. | Section 7.2 | [ ] |
+| **Class diagram:** it matches your code as it is now, not the plan you drew before show and tell 1 | Section 7 | [ ] |
+| **Workflow diagram:** it is a `stateDiagram-v2` with the four `Status` values, and shows where a new ticket starts | Section 7.2 | [ ] |
+| **Workflow diagram:** every arrow is a change your `canTransition` allows, and every change it allows has an arrow | Section 7.2 | [ ] |
 
 ## B. Done by the hand-in
 
@@ -133,6 +153,7 @@ Only for students aiming above the Satisfactory (C) band. If you are aiming for 
 | Add the rows for your Extended methods to the collection choice table | Section 7 | [ ] |
 | Coverage at least 75%, with the final report committed and a screenshot in your README | Section 6.3 | [ ] |
 | Second debugging log entry | Section 7 | [ ] |
+| Both diagrams and their descriptions updated for your final code, including your Extended methods and any feedback from show and tell 2 | Sections 7, 7.2 | [ ] |
 | Testing and Reflection sections written. The reflection must say what you changed after the show and tell feedback. | Section 7 | [ ] |
 | Every README section within its word count | Section 7 | [ ] |
 | At least 30 commits, made in at least 4 different weeks | Section 10 | [ ] |

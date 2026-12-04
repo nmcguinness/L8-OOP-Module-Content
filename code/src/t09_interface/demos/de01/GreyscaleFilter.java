@@ -29,4 +29,14 @@ public class GreyscaleFilter implements IImageFilter {
                 + 0.114 * ImageHelper.blue(pixel);
         return (int) Math.round(grey);
     }
+
+//    public static int luminance(int pixel) {
+//
+//        int threshold = 200;
+//
+//        double grey = 0.299 * ImageHelper.red(pixel)
+//                + 0.587 * ImageHelper.green(pixel)
+//                + 0.114 * ImageHelper.blue(pixel);
+//        return grey >= threshold ? (int) Math.round(grey) : 0;
+//    }
 }

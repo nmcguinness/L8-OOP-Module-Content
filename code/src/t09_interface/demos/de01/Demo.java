@@ -2,6 +2,8 @@ package t09_interface.demos.de01;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Applies one filter to each of four images, then two filters in series to a fifth image.
@@ -24,14 +26,14 @@ public class Demo {
         System.out.println();
 
         // One filter per image. Four different classes go through the same parameter type.
-        applyFilter(new GreyscaleFilter(), "woman.png");
-        applyFilter(new BoxBlurFilter(3), "peppers.png");
-        applyFilter(new SobelFilter(), "airplane.png");
-        applyFilter(new ScaleFilter(0.25), "airport.png");
+        applyFilter(new GreyscaleFilter(), "hummingbird.png");
+        applyFilter(new BoxBlurFilter(9), "hummingbird.png");
+        applyFilter(new SobelFilter(), "hummingbird.png");
+        applyFilter(new ScaleFilter(0.125), "hummingbird.png");
 
         // Two filters in series: the output of the first is the input of the second
         try {
-            IImageFilter blur = new BoxBlurFilter(2);
+            IImageFilter blur = new BoxBlurFilter(2); //Polymorphism
             IImageFilter edges = new SobelFilter();
 
             int[][] pixels = ImageHelper.readPng(IMAGE_FOLDER + "sailboat.png");
@@ -45,6 +47,13 @@ public class Demo {
         } catch (IOException e) {
             System.out.println("Could not process sailboat.png: " + e.getMessage());
         }
+
+//        List<IImageFilter> bloomFilter = new ArrayList<>(List.of(
+//                new SobelFilter(),
+//                new GreyscaleFilter(),
+//                new BoxBlurFilter(5)
+//        ));
+
     }
 
     /**
